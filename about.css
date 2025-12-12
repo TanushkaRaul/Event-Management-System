@@ -1,0 +1,155 @@
+/* Reset Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+    color: #333;
+    padding: 40px 20px;
+}
+
+/* Container */
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    font-size: 3em;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    text-align: center;
+    font-style: italic;
+    color: #f0f0f0;
+    margin-bottom: 40px;
+}
+
+/* Section Titles */
+.about-section h2 {
+    color: #4b0082;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs & Lists */
+.about-section p, .about-section li {
+    font-size: 1.05em;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.about-section ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* Contact Info */
+.contact p {
+    margin: 6px 0;
+}
+
+/* Suggestion Form */
+.suggestion-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.suggestion-form label {
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #4b0082;
+}
+
+.suggestion-form input,
+.suggestion-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 1em;
+    outline: none;
+    transition: 0.3s;
+}
+
+.suggestion-form input:focus,
+.suggestion-form textarea:focus {
+    border-color: #6a0dad;
+    box-shadow: 0 0 5px rgba(106, 13, 173, 0.3);
+}
+
+/* Button */
+.suggestion-form button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.suggestion-form button:hover {
+    background-color: #4b0082;
+    transform: scale(1.03);
+}
+
+/* Popup Background */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Popup Content Box */
+.popup-content {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 90%;
+}
+
+.popup-content h3 {
+    color: #4b0082;
+    margin-bottom: 10px;
+}
+
+.popup-content button {
+    margin-top: 20px;
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.popup-content button:hover {
+    background-color: #4b0082;
+}
